@@ -1,0 +1,12 @@
+name: My First GitHub Action
+
+on:
+  workflow_dispatch:  # allows you to trigger manually
+  push:               # also runs whenever you push a commit
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 21f1003854@ds.study.iitm.ac.in
+        run: echo "Hello, world!"
